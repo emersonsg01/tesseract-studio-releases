@@ -1,8 +1,18 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-04",
   "studio": "Tesseract Studio",
   "news": [
+    {
+      "id": "n-tesseract-equalizer",
+      "type": "novo",
+      "title": "Chegou o Tesseract Equalizer",
+      "body": "Equalização, efeitos e roteamento de áudio: uma fonte tocando em várias saídas, cada uma com EQ de 16 bandas, áudio espacial e plugins VST3. Antes chamado EqualizerX.",
+      "programId": "tesseract-equalizer",
+      "version": "0.1.0",
+      "date": "2026-12-04",
+      "featured": true
+    },
     {
       "id": "n-downloader-2-0",
       "type": "atualizacao",
@@ -127,6 +137,75 @@
         }
       },
       "githubTagPrefix": "tesseract-audio-editor-v"
+    },
+    {
+      "id": "tesseract-equalizer",
+      "name": "Tesseract Equalizer",
+      "tagline": "Equalização, efeitos e roteamento de áudio para várias saídas.",
+      "category": "Áudio",
+      "status": "disponivel",
+      "version": "0.1.0",
+      "releaseDate": "2026-12-04",
+      "developer": "Tesseract Studio",
+      "github": "emersonsg01/tesseract-studio-releases",
+      "githubTagPrefix": "tesseract-equalizer-v",
+      "githubAssets": {
+        "win32": "windows-x64-setup\\.exe$",
+        "linux": "",
+        "darwin": ""
+      },
+      "art": {
+        "shape": "wave",
+        "icon": "icons/tesseract-equalizer.png"
+      },
+      "description": [
+        "Suíte de equalização, efeitos e roteamento de áudio da Tesseract Studio. Uma fonte (o som do sistema, um programa, o microfone ou o Tesseract Player embutido) toca em várias saídas ao mesmo tempo.",
+        "Cada saída tem a sua própria cadeia: equalizador de 16 bandas (gráfico ou paramétrico), Bass Boost, intensificadores de graves e agudos, loudness, surround, áudio espacial HRTF, compressor, limitador, plugins VST3, volume por canal e sincronia.",
+        "O áudio roda num serviço separado: fechar a janela não interrompe o som, e cada plugin VST3 roda isolado. As configurações ficam salvas e a rota volta sozinha quando um dispositivo reconecta. Antes chamado EqualizerX."
+      ],
+      "features": [
+        "Várias saídas de áudio ao mesmo tempo",
+        "Equalizador de 16 bandas por saída",
+        "Áudio espacial HRTF e surround",
+        "Plugins VST3 isolados",
+        "Tesseract Player embutido",
+        "Controle remoto pelo celular ou pela TV"
+      ],
+      "video": null,
+      "requirements": {
+        "so": "Windows 10 ou 11 (64 bits)",
+        "outros": "O dispositivo virtual de áudio é instalado à parte."
+      },
+      "windows": {
+        "displayName": "^(Tesseract Equalizer|EqualizerX)\\b",
+        "exe": "bin\\TesseractEqualizer.exe",
+        "installArgs": [
+          "/VERYSILENT",
+          "/SUPPRESSMSGBOXES",
+          "/NORESTART",
+          "/SP-",
+          "/CURRENTUSER"
+        ]
+      },
+      "platforms": {
+        "win32": {
+          "url": "https://github.com/emersonsg01/tesseract-studio-releases/releases/download/tesseract-equalizer-v0.1.0/TesseractEqualizer-0.1.0-windows-x64-setup.exe",
+          "file": "TesseractEqualizer-0.1.0-windows-x64-setup.exe",
+          "sha256": "f0262efb7c8f35f77af7be473956d4c59a157f5e6afa91cab7762417417f442b",
+          "size": 23546828
+        }
+      },
+      "changelog": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-04",
+          "notes": [
+            "Novo nome: o EqualizerX agora se chama Tesseract Equalizer",
+            "Novo ícone na paleta Dusty Blue Suede",
+            "O instalador atualiza a instalação do EqualizerX e as configurações são copiadas na primeira execução"
+          ]
+        }
+      ]
     },
     {
       "id": "tesseract-film-editor",
@@ -391,7 +470,7 @@
         "outros": "Internet durante a instalação: o assistente baixa o Python e o PyTorch para a sua GPU (alguns GB)."
       },
       "windows": {
-        "displayName": "^(Tesseract Photo Editor|Ultra Upscale)\b",
+        "displayName": "^(Tesseract Photo Editor|Ultra Upscale)\\b",
         "exe": "TesseractPhotoEditor.exe",
         "installArgs": [
           "/silent"
