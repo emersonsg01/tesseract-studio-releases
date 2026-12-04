@@ -156,7 +156,7 @@
       },
       "art": {
         "shape": "wave",
-        "icon": "icons/tesseract-equalizer.png"
+        "icon": "https://raw.githubusercontent.com/emersonsg01/tesseract-studio-releases/main/icons/tesseract-equalizer.png"
       },
       "description": [
         "Suíte de equalização, efeitos e roteamento de áudio da Tesseract Studio. Uma fonte (o som do sistema, um programa, o microfone ou o Tesseract Player embutido) toca em várias saídas ao mesmo tempo.",
