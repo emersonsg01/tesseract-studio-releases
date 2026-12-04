@@ -1,0 +1,636 @@
+{
+  "schema": 2,
+  "updatedAt": "2026-12-02",
+  "studio": "Tesseract Studio",
+  "news": [
+    {
+      "id": "n-downloader-2-0",
+      "type": "atualizacao",
+      "title": "Max Downloader agora é Tesseract Downloader 2.0",
+      "body": "Novo nome, novo ícone e atualização tranquila: o instalador substitui a versão antiga e mantém as suas configurações e o FFmpeg já baixado.",
+      "programId": "tesseract-downloader",
+      "version": "2.0.0",
+      "date": "2026-12-01",
+      "featured": true
+    },
+    {
+      "id": "n-music-1-2",
+      "type": "atualizacao",
+      "title": "Tonalis agora se chama Tesseract Music",
+      "body": "A academia de música com 8 instrumentos e 96 aulas ganhou nome e ícone novos. Instale por cima: aulas, XP e conquistas continuam salvos.",
+      "programId": "tesseract-music",
+      "version": "1.2.0",
+      "date": "2026-12-01",
+      "featured": true
+    },
+    {
+      "id": "n-film-editor",
+      "type": "anuncio",
+      "title": "Lumen Cut agora é Tesseract Film Editor",
+      "body": "O editor de vídeo com edição automática por IA, efeitos na GPU e FFmpeg nativo passa a fazer parte da família Tesseract.",
+      "programId": "tesseract-film-editor",
+      "date": "2026-12-01",
+      "featured": true
+    },
+    {
+      "id": "n-photo-editor",
+      "type": "anuncio",
+      "title": "Ultra Upscale vira Tesseract Photo Editor",
+      "body": "Biblioteca, revelação, edição em camadas, álbuns e IA Studio num estúdio fotográfico 100% local.",
+      "programId": "tesseract-photo-editor",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "n-audio-2-1-2",
+      "type": "atualizacao",
+      "title": "Tesseract Audio Editor 2.1.2 com ícone novo",
+      "body": "Novo ícone na paleta Dusty Blue Suede e documentação revisada, com guia de primeiros passos. Editor multipista com 28 efeitos, som espacial 3D e exportação em 18 formatos.",
+      "programId": "tesseract-audio-editor",
+      "version": "2.1.2",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "n-cad-1-4",
+      "type": "atualizacao",
+      "title": "Tesseract CAD 1.4",
+      "body": "CAD paramétrico com kernel OpenCascade, aceleração por GPU e servidor MCP para o Claude modelar, enxergar e validar peças.",
+      "programId": "tesseract-cad",
+      "version": "1.4.0",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "n-climatic-1-1",
+      "type": "atualizacao",
+      "title": "Tesseract Climatic Monitoring 1.1",
+      "body": "Painel climático global com dados de satélites e sensores, rastreio de aeronaves e alarmes por localização.",
+      "programId": "tesseract-climatic",
+      "version": "1.1.0",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "n-em-desenvolvimento",
+      "type": "desenvolvimento",
+      "title": "Novos programas a caminho",
+      "body": "Hypercube 3D, Fluxo, Prisma, Vértice, Eco, Órbita e Nébula estão em desenvolvimento na Tesseract Studio. Acompanhe por aqui.",
+      "programId": "nebula",
+      "date": "2026-12-02",
+      "featured": true
+    }
+  ],
+  "programs": [
+    {
+      "id": "tesseract-audio-editor",
+      "name": "Tesseract Audio Editor",
+      "tagline": "Editor de áudio multipista com som espacial 3D.",
+      "category": "Áudio",
+      "status": "disponivel",
+      "version": "2.1.2",
+      "releaseDate": "2026-12-02",
+      "developer": "Tesseract Studio",
+      "github": "emersonsg01/tesseract-studio-releases",
+      "art": {
+        "shape": "rings",
+        "icon": "icons/tesseract-audio-editor.png"
+      },
+      "description": [
+        "Editor de áudio multipista profissional, com DSP próprio, som espacial 3D e exportação em 18 formatos.",
+        "Grave várias faixas com compensação de latência, edite na timeline com fades e snap, reduza ruído, sincronize faixas automaticamente, detecte o BPM e mude o andamento ou o tom.",
+        "No mixer você tem barramentos auxiliares, medidores de pico, RMS e LUFS e 28 efeitos, de EQ paramétrico e compressor a espacializador 3D (HRTF) e modulador de voz. Os projetos podem ser mono, estéreo, binaurais, 5.1, 7.1.4 (Dolby Atmos), 9.1.6 ou Ambisonics."
+      ],
+      "features": [
+        "Timeline multipista e gravação",
+        "28 efeitos com DSP próprio",
+        "Som espacial 3D e Dolby Atmos (7.1.4)",
+        "Redução de ruído espectral",
+        "Exportação em 18 formatos com FFmpeg",
+        "Medidores LUFS e masterização"
+      ],
+      "video": null,
+      "requirements": {
+        "so": "Windows 10 ou 11 (64 bits)",
+        "disco": "≈ 500 MB",
+        "outros": "Placa de som com saída estéreo. Para monitorar surround em alto-falantes, a placa precisa ter os canais do layout; sem ela, o monitoramento é binaural pelos fones."
+      },
+      "windows": {
+        "displayName": "^Tesseract Audio Editor\\b",
+        "exe": "Tesseract Audio Editor.exe",
+        "installArgs": [
+          "/S"
+        ]
+      },
+      "platforms": {
+        "win32": {
+          "url": "https://github.com/emersonsg01/tesseract-studio-releases/releases/download/tesseract-audio-editor-v2.1.2/Tesseract-Audio-Editor-Setup-2.1.2.exe",
+          "file": "Tesseract-Audio-Editor-Setup-2.1.2.exe",
+          "sha256": "a0c08f80a9f07a7ab10c370afb50e5a16cc0e1a7d2b79b98f644b37931a01916",
+          "size": 144840216
+        }
+      },
+      "githubTagPrefix": "tesseract-audio-editor-v"
+    },
+    {
+      "id": "tesseract-film-editor",
+      "name": "Tesseract Film Editor",
+      "tagline": "Edição de vídeo com IA, efeitos na GPU e FFmpeg nativo.",
+      "category": "Vídeo",
+      "status": "disponivel",
+      "version": "0.2.0",
+      "releaseDate": "2026-12-01",
+      "developer": "Tesseract Studio",
+      "github": "emersonsg01/tesseract-studio-releases",
+      "art": {
+        "shape": "wave",
+        "icon": "icons/tesseract-film-editor.png"
+      },
+      "description": [
+        "Editor de vídeo com edição automática por IA (Claude, GPT ou modelos locais), efeitos e correção de cor na GPU, chroma key, redução de ruído, câmera lenta interpolada e upscale.",
+        "No desktop, a exportação usa o FFmpeg nativo: sem limite de memória, com todos os núcleos do processador ou o codificador da placa de vídeo, gravando direto no disco. Um servidor MCP deixa agentes de IA editarem junto com você.",
+        "Antes chamado Lumen Cut."
+      ],
+      "features": [
+        "Edição automática por IA",
+        "Efeitos e correção de cor na GPU",
+        "Chroma key e redução de ruído",
+        "Câmera lenta interpolada e upscale (Real-ESRGAN)",
+        "Exportação com FFmpeg nativo (CPU ou GPU)",
+        "Servidor MCP para agentes de IA"
+      ],
+      "video": {
+        "type": "mp4",
+        "src": "https://portifolio-henna-omega.vercel.app/assets/videos/lumen-cut.mp4",
+        "poster": "https://portifolio-henna-omega.vercel.app/assets/videos/lumen-cut.webp"
+      },
+      "requirements": {
+        "so": "Windows 10 ou 11 (64 bits), com WebView2",
+        "memoria": "8 GB RAM",
+        "gpu": "Recomendada"
+      },
+      "windows": {
+        "displayName": "^(Tesseract Film Editor|Lumen Cut)\\b",
+        "installArgs": [
+          "/S"
+        ]
+      },
+      "platforms": {
+        "win32": {
+          "url": "https://github.com/emersonsg01/tesseract-studio-releases/releases/download/tesseract-film-editor-v0.2.0/Tesseract.Film.Editor_0.2.0_x64-setup.exe",
+          "file": "Tesseract.Film.Editor_0.2.0_x64-setup.exe",
+          "sha256": "f5a71010d91d879f0f8beca9460c7e8f26029c4cccceb150c06e0bc26adf42d7",
+          "size": 31923576
+        }
+      },
+      "githubTagPrefix": "tesseract-film-editor-v"
+    },
+    {
+      "id": "tesseract-downloader",
+      "name": "Tesseract Downloader",
+      "tagline": "Baixe vídeos ou só o áudio de mais de 1.800 sites.",
+      "category": "Utilitários",
+      "status": "disponivel",
+      "version": "2.0.0",
+      "releaseDate": "2026-12-01",
+      "developer": "Tesseract Studio",
+      "github": "emersonsg01/Max-Downloader",
+      "art": {
+        "shape": "grid",
+        "icon": "icons/tesseract-downloader.png"
+      },
+      "description": [
+        "Baixe vídeos ou só o áudio de YouTube, Instagram, TikTok, X, Vimeo, SoundCloud e mais de 1.800 sites, com uma interface moderna e minimalista.",
+        "Escolha resolução até 8K, quadros por segundo, HDR, formato e codec, ou extraia só o áudio em MP3, M4A, FLAC, WAV e outros. Dá para cortar só um trecho, baixar playlists inteiras, pular patrocínios e incorporar capa, metadados e legendas.",
+        "Antes chamado Max Downloader. Depois de instalar, abra Ajustes › Componentes e instale o FFmpeg."
+      ],
+      "features": [
+        "Vídeo até 8K, 60 fps e HDR",
+        "Somente áudio em MP3, FLAC, WAV e mais",
+        "Playlists e corte de trechos",
+        "Pula patrocínios (SponsorBlock)",
+        "Fila com progresso e nova tentativa",
+        "Tema claro, escuro ou automático"
+      ],
+      "video": null,
+      "requirements": {
+        "so": "Windows 10 ou 11 (64 bits)",
+        "outros": "Microsoft Edge WebView2; Node.js ou Deno recomendado para o YouTube"
+      },
+      "changelog": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-01",
+          "notes": [
+            "Novo nome: Tesseract Downloader",
+            "Novo ícone de tesseract com a seta de download",
+            "O instalador substitui o Max Downloader 1.x e mantém configurações e FFmpeg"
+          ]
+        }
+      ],
+      "windows": {
+        "displayName": "^(Tesseract Downloader|Max Downloader)\\b",
+        "installArgs": [
+          "/VERYSILENT",
+          "/SUPPRESSMSGBOXES",
+          "/NORESTART",
+          "/SP-"
+        ]
+      },
+      "platforms": {
+        "win32": {
+          "url": "https://github.com/emersonsg01/Max-Downloader/releases/download/v2.0.0/TesseractDownloader-Setup-2.0.0.exe",
+          "file": "TesseractDownloader-Setup-2.0.0.exe",
+          "sha256": "aeb0f6cd1731c52f0cd6f5167d3b6030c5bbe9733cca39570ddbfc7ad476606a",
+          "size": 24040225
+        }
+      }
+    },
+    {
+      "id": "tesseract-music",
+      "name": "Tesseract Music",
+      "tagline": "Academia de música: 8 instrumentos e 96 aulas.",
+      "category": "Educação",
+      "status": "disponivel",
+      "version": "1.2.0",
+      "releaseDate": "2026-12-01",
+      "developer": "Tesseract Studio",
+      "github": "emersonsg01/tesseract-studio-releases",
+      "art": {
+        "shape": "rings",
+        "icon": "icons/tesseract-music.png"
+      },
+      "description": [
+        "Aprenda música do iniciante ao avançado: escolha um instrumento ou o canto e siga uma trilha de aulas com videoaulas animadas e narradas.",
+        "Os exercícios dão feedback em tempo real pelo microfone, mostrando se a nota está acima ou abaixo. Há treino de ritmo, treino de ouvido, quiz, respiração guiada e medição da extensão vocal.",
+        "Inclui afinador com precisão de 1 cent, metrônomo, dicionário de acordes, explorador de escalas e um estúdio com bateria eletrônica e teclado virtual. Antes chamado Tonalis."
+      ],
+      "features": [
+        "Violão, guitarra, piano, canto, baixo, ukulele, violino e bateria",
+        "96 aulas em 3 níveis",
+        "Exercícios com feedback pelo microfone",
+        "Afinador e metrônomo",
+        "Acordes, escalas e treino de ouvido",
+        "XP, conquistas e meta diária"
+      ],
+      "video": null,
+      "requirements": {
+        "so": "Windows 10 ou 11 (64 bits)",
+        "outros": "Microfone para os exercícios"
+      },
+      "changelog": [
+        {
+          "version": "1.2.0",
+          "date": "2026-12-01",
+          "notes": [
+            "O Tonalis agora se chama Tesseract Music",
+            "Novo ícone: um tesseract com uma colcheia no centro",
+            "Instale por cima do Tonalis: o progresso salvo é mantido"
+          ]
+        }
+      ],
+      "windows": {
+        "displayName": "^(Tesseract Music|Tonalis)\\b",
+        "exe": "Tesseract Music.exe",
+        "installArgs": [
+          "/S"
+        ]
+      },
+      "platforms": {
+        "win32": {
+          "url": "https://github.com/emersonsg01/tesseract-studio-releases/releases/download/tesseract-music-v1.2.0/Tesseract-Music-Setup-1.2.0.exe",
+          "file": "Tesseract-Music-Setup-1.2.0.exe",
+          "sha256": "1b5098c2fded3e6185745277fa53c50c429bd1c4220d18f2ef9bd0737d200107",
+          "size": 94282236
+        }
+      },
+      "githubTagPrefix": "tesseract-music-v"
+    },
+    {
+      "id": "tesseract-climatic",
+      "name": "Tesseract Climatic Monitoring",
+      "tagline": "O clima do planeta em tempo real, com satélites e alarmes.",
+      "category": "Ciência",
+      "status": "disponivel",
+      "version": "1.1.0",
+      "releaseDate": "2026-12-01",
+      "developer": "Tesseract Studio",
+      "github": "emersonsg01/tesseract-studio-releases",
+      "art": {
+        "shape": "orbit",
+        "icon": "icons/tesseract-climatic.png"
+      },
+      "description": [
+        "Painel de monitoramento climático global que cruza dados de satélites, agências meteorológicas e redes de sensores do mundo inteiro, todos gratuitos e sem chave de API.",
+        "Um globo 3D mostra satélites em órbita, vento, nuvens, raios, ciclones com cone de incerteza, queimadas, sismos, vulcões e aeronaves em tempo real. A tela Ao vivo traz a Terra inteira fotografada pela câmera EPIC da NASA.",
+        "Configure alarmes por localização e receba notificações. Um índice de risco cruza 9 dimensões para o lugar escolhido."
+      ],
+      "features": [
+        "Globo 3D com satélites ao vivo",
+        "Ciclones, queimadas, sismos e vulcões",
+        "Aeronaves em tempo real (ADS-B)",
+        "Imagens da NASA (EPIC e GOES)",
+        "Alarmes por localização",
+        "Índice de risco em 9 dimensões"
+      ],
+      "video": {
+        "type": "mp4",
+        "src": "https://portifolio-henna-omega.vercel.app/assets/videos/terra-viva.mp4",
+        "poster": "https://portifolio-henna-omega.vercel.app/assets/videos/terra-viva.webp"
+      },
+      "requirements": {
+        "so": "Windows 10+, Linux (AppImage) ou macOS",
+        "gpu": "WebGL",
+        "outros": "Internet"
+      },
+      "windows": {
+        "displayName": "^Tesseract Climatic Monitoring\\b",
+        "exe": "Tesseract Climatic Monitoring.exe",
+        "installArgs": [
+          "/S"
+        ]
+      },
+      "platforms": {
+        "win32": {
+          "url": "https://github.com/emersonsg01/tesseract-studio-releases/releases/download/tesseract-climatic-v1.1.0/TesseractClimatic-Setup-1.1.0.exe",
+          "file": "TesseractClimatic-Setup-1.1.0.exe",
+          "sha256": "4fa3dfe760e0de972bf20cd35ee4a1477173db9e7312cf49904b9718212d423c",
+          "size": 122976144
+        }
+      },
+      "githubTagPrefix": "tesseract-climatic-v"
+    },
+    {
+      "id": "tesseract-photo-editor",
+      "name": "Tesseract Photo Editor",
+      "tagline": "Estúdio fotográfico completo com IA, 100% local.",
+      "category": "Imagem",
+      "status": "disponivel",
+      "version": "2.1.0",
+      "releaseDate": "2026-12-01",
+      "developer": "Tesseract Studio",
+      "github": "emersonsg01/tesseract-studio-releases",
+      "art": {
+        "shape": "prism",
+        "icon": "icons/tesseract-photo-editor.png"
+      },
+      "description": [
+        "Biblioteca e revelação de fotos, edição em camadas, álbuns com diagramação automática e o IA Studio para upscale e restauração, tudo no seu computador, sem nuvem e sem assinatura.",
+        "A biblioteca importa JPG, PNG, TIFF, WebP, HEIC e RAW, com estrelas, bandeiras, coleções e busca. A revelação aplica ajustes não destrutivos na GPU. O editor tem camadas, máscaras, seleção de assunto por IA, remoção de objetos e preenchimento generativo.",
+        "Os álbuns são diagramados automaticamente pela data e proporção das fotos e exportados em JPG ou PDF de 300 dpi. Antes chamado Ultra Upscale."
+      ],
+      "features": [
+        "Biblioteca com suporte a RAW",
+        "Revelação não destrutiva na GPU",
+        "Camadas, máscaras e seleção por IA",
+        "Remover objetos e preenchimento generativo",
+        "Upscale, rostos e fotos antigas (IA Studio)",
+        "Álbuns com diagramação automática"
+      ],
+      "video": null,
+      "requirements": {
+        "so": "Windows 10 ou 11 (64 bits)",
+        "gpu": "Recomendada (qualquer marca)",
+        "memoria": "16 GB RAM recomendados",
+        "outros": "Internet durante a instalação: o assistente baixa o Python e o PyTorch para a sua GPU (alguns GB)."
+      },
+      "windows": {
+        "displayName": "^(Tesseract Photo Editor|Ultra Upscale)\b",
+        "exe": "TesseractPhotoEditor.exe",
+        "installArgs": [
+          "/silent"
+        ]
+      },
+      "platforms": {
+        "win32": {
+          "url": "https://github.com/emersonsg01/tesseract-studio-releases/releases/download/tesseract-photo-editor-v2.1.0/TesseractPhotoEditor-Setup.exe",
+          "file": "TesseractPhotoEditor-Setup.exe",
+          "sha256": "ad5aa0899419260cc3a51d937d4ade3598873f34a29d3ec48e6ed2736968246a",
+          "size": 455168
+        }
+      },
+      "githubTagPrefix": "tesseract-photo-editor-v"
+    },
+    {
+      "id": "tesseract-cad",
+      "name": "Tesseract CAD",
+      "tagline": "CAD paramétrico com OpenCascade, GPU e MCP para o Claude.",
+      "category": "CAD",
+      "status": "disponivel",
+      "version": "1.4.0",
+      "releaseDate": "2026-11-30",
+      "developer": "Tesseract Studio",
+      "github": "emersonsg01/tesseract-studio-releases",
+      "art": {
+        "shape": "cube",
+        "icon": "icons/tesseract-cad.png"
+      },
+      "description": [
+        "CAD paramétrico com kernel B-rep exato (OpenCascade), aceleração por GPU e processamento paralelo em todos os núcleos.",
+        "Junta o melhor dos CADs profissionais: linha do tempo paramétrica, esboços com restrições, assistente de furos, tabelas de configuração, empurrar e puxar e desenho técnico com remoção exata de linhas ocultas.",
+        "Pelo servidor MCP nativo, o Claude modela, enxerga e valida a peça, e você acompanha cada passo ao vivo na janela do app."
+      ],
+      "features": [
+        "Kernel B-rep exato (OpenCascade)",
+        "Linha do tempo paramétrica",
+        "Esboços com restrições",
+        "Desenho técnico com cotas",
+        "Medições exatas de volume, área e inércia",
+        "Servidor MCP para o Claude"
+      ],
+      "video": {
+        "type": "mp4",
+        "src": "https://portifolio-henna-omega.vercel.app/assets/videos/projetista.mp4",
+        "poster": "https://portifolio-henna-omega.vercel.app/assets/videos/projetista.webp"
+      },
+      "requirements": {
+        "so": "Windows 10 ou 11 (64 bits)",
+        "gpu": "Recomendada",
+        "disco": "≈ 400 MB"
+      },
+      "windows": {
+        "displayName": "^Tesseract CAD\\b",
+        "exe": "TesseractCAD.exe",
+        "installArgs": [
+          "/S"
+        ]
+      },
+      "platforms": {
+        "win32": {
+          "url": "https://github.com/emersonsg01/tesseract-studio-releases/releases/download/tesseract-cad-v1.4.0/Tesseract-CAD-Setup-1.4.0.exe",
+          "file": "Tesseract-CAD-Setup-1.4.0.exe",
+          "sha256": "2ff657bfd90dd40bc616e371aaebcd135129d5c4f23f29cf1e2f64ae9dfc53d5",
+          "size": 137176399
+        }
+      },
+      "githubTagPrefix": "tesseract-cad-v"
+    },
+    {
+      "id": "hypercube-3d",
+      "name": "Hypercube 3D",
+      "tagline": "Modelagem e renderização 3D para criadores.",
+      "category": "3D",
+      "status": "desenvolvimento",
+      "version": "0.1.0",
+      "expected": "Em breve",
+      "developer": "Tesseract Studio",
+      "art": {
+        "shape": "cube"
+      },
+      "description": [
+        "O Hypercube 3D será a ferramenta de modelagem da Tesseract Studio: esculpir, texturizar e renderizar cenas completas sem sair do programa.",
+        "Materiais por nós, modificadores não destrutivos e visualização em tempo real, com exportação para glTF, FBX e OBJ."
+      ],
+      "features": [
+        "Escultura digital",
+        "Materiais físicos por nós",
+        "Renderização em tempo real",
+        "Exportação glTF, FBX e OBJ"
+      ],
+      "video": null,
+      "changelog": [],
+      "platforms": {}
+    },
+    {
+      "id": "fluxo",
+      "name": "Fluxo",
+      "tagline": "Edição de vídeo rápida, do corte à cor.",
+      "category": "Vídeo",
+      "status": "desenvolvimento",
+      "version": "0.1.0",
+      "expected": "Em breve",
+      "developer": "Tesseract Studio",
+      "art": {
+        "shape": "wave"
+      },
+      "description": [
+        "O Fluxo será um editor de vídeo pensado para entregar rápido, com linha do tempo magnética, correção de cor e exportação em lote."
+      ],
+      "features": [
+        "Linha do tempo magnética",
+        "Correção de cor",
+        "Legendas automáticas",
+        "Exportação em lote"
+      ],
+      "video": null,
+      "changelog": [],
+      "platforms": {}
+    },
+    {
+      "id": "prisma",
+      "name": "Prisma",
+      "tagline": "Edição de imagens e pintura digital.",
+      "category": "Imagem",
+      "status": "desenvolvimento",
+      "version": "0.1.0",
+      "expected": "Em breve",
+      "developer": "Tesseract Studio",
+      "art": {
+        "shape": "prism"
+      },
+      "description": [
+        "O Prisma vai reunir edição fotográfica e pintura digital, com camadas de ajuste não destrutivas e pincéis sensíveis à pressão."
+      ],
+      "features": [
+        "Camadas de ajuste não destrutivas",
+        "Máscaras inteligentes",
+        "Pincéis sensíveis à pressão"
+      ],
+      "video": null,
+      "changelog": [],
+      "platforms": {}
+    },
+    {
+      "id": "vertice",
+      "name": "Vértice",
+      "tagline": "Desenho técnico e CAD 2D preciso.",
+      "category": "CAD",
+      "status": "desenvolvimento",
+      "version": "0.1.0",
+      "expected": "Em breve",
+      "developer": "Tesseract Studio",
+      "art": {
+        "shape": "grid"
+      },
+      "description": [
+        "O Vértice será a ferramenta de desenho técnico 2D, com cotas automáticas, camadas, blocos reutilizáveis e suporte a DXF."
+      ],
+      "features": [
+        "Cotas automáticas",
+        "Blocos e bibliotecas",
+        "Importação e exportação DXF"
+      ],
+      "video": null,
+      "changelog": [],
+      "platforms": {}
+    },
+    {
+      "id": "eco",
+      "name": "Eco",
+      "tagline": "Gravação de podcasts simples e rápida.",
+      "category": "Áudio",
+      "status": "desenvolvimento",
+      "version": "0.1.0",
+      "expected": "Em breve",
+      "developer": "Tesseract Studio",
+      "art": {
+        "shape": "rings"
+      },
+      "description": [
+        "O Eco será um gravador de podcasts e locuções com redução de ruído em um clique e masterização automática para streaming."
+      ],
+      "features": [
+        "Redução de ruído",
+        "Masterização para streaming",
+        "Gravação multipista"
+      ],
+      "video": null,
+      "changelog": [],
+      "platforms": {}
+    },
+    {
+      "id": "orbita",
+      "name": "Órbita",
+      "tagline": "Gestão de projetos criativos em equipe.",
+      "category": "Produtividade",
+      "status": "desenvolvimento",
+      "version": "0.1.0",
+      "expected": "Em breve",
+      "developer": "Tesseract Studio",
+      "art": {
+        "shape": "orbit"
+      },
+      "description": [
+        "O Órbita vai organizar os projetos do estúdio: quadros kanban, cronogramas e revisão de arquivos com comentários, integrado aos programas Tesseract."
+      ],
+      "features": [
+        "Quadros kanban",
+        "Cronograma visual",
+        "Revisão com comentários"
+      ],
+      "video": null,
+      "changelog": [],
+      "platforms": {}
+    },
+    {
+      "id": "nebula",
+      "name": "Nébula",
+      "tagline": "Assistente criativo com IA para todo o estúdio.",
+      "category": "IA",
+      "status": "desenvolvimento",
+      "version": "0.1.0",
+      "expected": "Em breve",
+      "developer": "Tesseract Studio",
+      "art": {
+        "shape": "nebula"
+      },
+      "description": [
+        "A Nébula será um assistente que entende o que você está criando e ajuda em qualquer programa da Tesseract Studio, em linguagem natural."
+      ],
+      "features": [
+        "Comandos em linguagem natural",
+        "Automação entre programas",
+        "Geração de variações"
+      ],
+      "video": null,
+      "changelog": [],
+      "platforms": {}
+    }
+  ]
+}
